@@ -1,0 +1,239 @@
+{
+  "parte": 3,
+  "descricao": "Métricas RGB por região/ROI, histogramas, CLAHE, Gaussiano, Canny e zooms",
+  "carregamento": {
+    "funcao": "cv2.imdecode(np.fromfile) (= cv2.imread) + cv2.cvtColor(BGR2RGB)",
+    "dtype": "uint8",
+    "mascaras": "mascaras/mascara_{manto,rosto,vestido}.png, 0/255, selecao = mascara > 0",
+    "validacao": "shape (H, W) igual ao da imagem, valores {0,255}, nao vazia, regioes disjuntas, igual ao mapa_regioes.png"
+  },
+  "metricas": {
+    "estatisticas": "media e desvio padrao populacional (ddof=0) de R, G, B; contagem de pixels",
+    "calculadas_sobre": "imagem original (nunca na imagem realcada)",
+    "histograma": "256 bins por canal, normalizado (soma = 1)"
+  },
+  "clahe": {
+    "espaco_cor": "LAB (canal L apenas)",
+    "clipLimit": 2.0,
+    "tileGridSize": [
+      8,
+      8
+    ]
+  },
+  "gaussiano": {
+    "ksize": [
+      5,
+      5
+    ],
+    "sigma": 1.0
+  },
+  "canny": {
+    "limiar_baixo": 50,
+    "limiar_alto": 150,
+    "apertureSize": 3,
+    "L2gradient": true,
+    "entrada": "escala de cinza (cv2.COLOR_RGB2GRAY)"
+  },
+  "zoom": {
+    "fator": 3,
+    "interpolacao": "INTER_NEAREST"
+  },
+  "canny_variantes": [
+    "canny_original",
+    "canny_gaussiano",
+    "canny_clahe_gaussiano (Gaussiano aplicado depois do CLAHE)"
+  ],
+  "imagem_principal": {
+    "imagem": "img_011.jpeg",
+    "shape": [
+      1800,
+      1200,
+      3
+    ],
+    "regioes_mascara": {
+      "manto": 329117,
+      "rosto": 22847,
+      "vestido": 351645
+    },
+    "caixa_manto_xyxy": [
+      275,
+      15,
+      911,
+      1689
+    ],
+    "rois_xyxy": {
+      "manto_estrelas_direita": [
+        720,
+        480,
+        900,
+        680
+      ],
+      "manto_estrelas_esquerda": [
+        300,
+        700,
+        440,
+        900
+      ],
+      "manto_borda_inferior": [
+        780,
+        1180,
+        920,
+        1380
+      ],
+      "vestido_padrao_floral": [
+        450,
+        900,
+        650,
+        1100
+      ],
+      "rosto_detalhe": [
+        440,
+        120,
+        620,
+        330
+      ]
+    }
+  },
+  "outras_imagens": {
+    "img_001": {
+      "arquivo": "img_001.png",
+      "titulo": "A Virgem e o Menino",
+      "rois_xyxy": {
+        "manto_azul_dobras": [
+          80,
+          640,
+          280,
+          840
+        ],
+        "rosto": [
+          370,
+          210,
+          510,
+          400
+        ]
+      }
+    },
+    "img_002": {
+      "arquivo": "img_002.png",
+      "titulo": "A morte de Sócrates",
+      "rois_xyxy": {
+        "sombra_fundo": [
+          60,
+          100,
+          340,
+          330
+        ],
+        "grupo_figuras": [
+          440,
+          150,
+          700,
+          400
+        ]
+      }
+    },
+    "img_004": {
+      "arquivo": "img_004.png",
+      "titulo": "Hawk at Sunrise",
+      "rois_xyxy": {
+        "plumagem": [
+          300,
+          350,
+          450,
+          560
+        ],
+        "ondas": [
+          250,
+          800,
+          450,
+          950
+        ]
+      }
+    },
+    "img_006": {
+      "arquivo": "img_006.png",
+      "titulo": "Livro dos Mortos de Nany",
+      "rois_xyxy": {
+        "hieroglifos": [
+          680,
+          270,
+          880,
+          420
+        ],
+        "anubis_balanca": [
+          400,
+          440,
+          600,
+          640
+        ]
+      }
+    },
+    "img_010": {
+      "arquivo": "img_010.png",
+      "titulo": "Teodósio chega a Éfeso",
+      "rois_xyxy": {
+        "rosto_rei": [
+          340,
+          70,
+          500,
+          230
+        ],
+        "borda_decorativa": [
+          10,
+          250,
+          130,
+          470
+        ]
+      }
+    }
+  },
+  "convencao_roi": "(x0, y0, x1, y1) em pixels; recorte = img[y0:y1, x0:x1]",
+  "limitacoes": [
+    "Realces (CLAHE, Canny) apenas destacam estruturas existentes; nao criam detalhes ausentes e nao comprovam elementos ocultos.",
+    "CLAHE amplifica ruido e blocos de compressao JPEG (img_011 e JPEG; img_001-010 foram reduzidas na Parte 1 a partir de JPEGs).",
+    "Os limiares do Canny (50/150) sao fixos para todo o dataset; a densidade de bordas depende fortemente deles e do pre-processamento.",
+    "Densidade de bordas mede textura/contornos e tambem ruido; nao e medida de qualidade nem de conteudo.",
+    "Medias RGB dependem da reproducao digital (iluminacao da foto, balanco de branco, perfil de cor), nao da pigmentacao fisica.",
+    "Mascaras SAM sem verdade-terreno (sem IoU); pixels de borda entre regioes podem estar atribuidos a regiao vizinha.",
+    "ROIs retangulares escolhidas manualmente; outras escolhas mudam as metricas por ROI.",
+    "A ampliacao (INTER_NEAREST) e apenas visual: nao aumenta a resolucao real.",
+    "As imagens do dataset tem resolucoes/escalas diferentes (mapa_arquivos.csv); comparacoes entre obras sao exploratorias.",
+    "A coluna id do catalogo_dataset_pdsi.csv nao corresponde ao nome img_XXX; usar mapa_arquivos.csv (arquivo_original)."
+  ],
+  "saidas": [
+    "comparacao_img_001.png",
+    "comparacao_img_002.png",
+    "comparacao_img_004.png",
+    "comparacao_img_006.png",
+    "comparacao_img_010.png",
+    "comparacao_img_011.png",
+    "comparacao_img_011_manto.png",
+    "densidade_bordas.csv",
+    "hist_rgb_img_001.png",
+    "hist_rgb_img_002.png",
+    "hist_rgb_img_004.png",
+    "hist_rgb_img_006.png",
+    "hist_rgb_img_010.png",
+    "hist_rgb_img_011.png",
+    "hist_rgb_img_011_manto.png",
+    "hist_rgb_img_011_rosto.png",
+    "hist_rgb_img_011_vestido.png",
+    "metricas_rgb.csv",
+    "rois_img_011.png",
+    "zoom_img_001_manto_azul_dobras.png",
+    "zoom_img_001_rosto.png",
+    "zoom_img_002_grupo_figuras.png",
+    "zoom_img_002_sombra_fundo.png",
+    "zoom_img_004_ondas.png",
+    "zoom_img_004_plumagem.png",
+    "zoom_img_006_anubis_balanca.png",
+    "zoom_img_006_hieroglifos.png",
+    "zoom_img_010_borda_decorativa.png",
+    "zoom_img_010_rosto_rei.png",
+    "zoom_img_011_manto_borda_inferior.png",
+    "zoom_img_011_manto_estrelas_direita.png",
+    "zoom_img_011_manto_estrelas_esquerda.png",
+    "zoom_img_011_rosto_detalhe.png",
+    "zoom_img_011_vestido_padrao_floral.png",
+    "parametros_processamento.json"
+  ]
+}

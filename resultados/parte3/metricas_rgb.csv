@@ -1,0 +1,25 @@
+imagem,titulo,regiao,tipo_regiao,roi_xyxy,n_pixels,fracao_imagem,media_R,media_G,media_B,dp_R,dp_G,dp_B
+img_011,Nossa Senhora de Guadalupe,imagem_inteira,global,,2160000,1.0,180.142,155.945,127.795,48.419,55.209,55.273
+img_011,Nossa Senhora de Guadalupe,manto,mascara,,329117,0.152369,119.082,109.266,92.054,25.323,27.914,32.662
+img_011,Nossa Senhora de Guadalupe,rosto,mascara,,22847,0.010577,177.886,154.529,142.913,22.137,22.414,20.567
+img_011,Nossa Senhora de Guadalupe,vestido,mascara,,351645,0.162799,163.277,128.044,103.286,38.382,41.125,38.325
+img_011,Nossa Senhora de Guadalupe,manto_estrelas_direita,roi,"[720, 480, 900, 680]",36000,0.016667,125.207,114.216,95.146,30.872,28.959,30.572
+img_011,Nossa Senhora de Guadalupe,manto_estrelas_esquerda,roi,"[300, 700, 440, 900]",28000,0.012963,127.601,114.929,94.337,23.986,20.206,27.57
+img_011,Nossa Senhora de Guadalupe,manto_borda_inferior,roi,"[780, 1180, 920, 1380]",28000,0.012963,122.968,105.848,80.402,39.046,40.585,47.22
+img_011,Nossa Senhora de Guadalupe,vestido_padrao_floral,roi,"[450, 900, 650, 1100]",40000,0.018519,170.122,136.636,110.472,39.021,41.864,39.132
+img_011,Nossa Senhora de Guadalupe,rosto_detalhe,roi,"[440, 120, 620, 330]",37800,0.0175,155.731,129.072,116.001,36.67,38.957,39.108
+img_001,A Virgem e o Menino,imagem_inteira,global,,850944,1.0,102.344,65.957,50.848,64.555,55.514,50.463
+img_001,A Virgem e o Menino,manto_azul_dobras,roi,"[80, 640, 280, 840]",40000,0.047007,45.34,33.085,40.713,36.244,22.112,24.825
+img_001,A Virgem e o Menino,rosto,roi,"[370, 210, 510, 400]",26600,0.031259,131.522,98.034,64.26,67.927,58.997,41.666
+img_002,A morte de Sócrates,imagem_inteira,global,,698368,1.0,47.548,36.838,25.615,30.102,22.722,15.95
+img_002,A morte de Sócrates,sombra_fundo,roi,"[60, 100, 340, 330]",64400,0.092215,28.582,24.585,18.91,11.134,8.595,6.276
+img_002,A morte de Sócrates,grupo_figuras,roi,"[440, 150, 700, 400]",65000,0.093074,64.93,52.509,37.816,35.155,28.919,20.075
+img_004,Hawk at Sunrise,imagem_inteira,global,,659456,1.0,118.433,98.272,66.599,33.779,26.466,18.451
+img_004,Hawk at Sunrise,plumagem,roi,"[300, 350, 450, 560]",31500,0.047767,131.362,107.671,76.744,25.8,20.053,14.19
+img_004,Hawk at Sunrise,ondas,roi,"[250, 800, 450, 950]",30000,0.045492,122.841,104.386,76.747,22.59,19.894,17.231
+img_006,Livro dos Mortos de Nany,imagem_inteira,global,,778240,1.0,159.142,128.281,87.866,33.208,31.619,30.855
+img_006,Livro dos Mortos de Nany,hieroglifos,roi,"[680, 270, 880, 420]",30000,0.038549,153.042,124.096,87.995,38.18,33.922,28.507
+img_006,Livro dos Mortos de Nany,anubis_balanca,roi,"[400, 440, 600, 640]",40000,0.051398,146.215,117.16,75.247,43.279,35.854,29.422
+img_010,Teodósio chega a Éfeso,imagem_inteira,global,,926720,1.0,64.998,61.941,67.52,75.243,67.107,75.41
+img_010,Teodósio chega a Éfeso,rosto_rei,roi,"[340, 70, 500, 230]",25600,0.027624,73.861,85.98,106.695,80.103,62.712,81.357
+img_010,Teodósio chega a Éfeso,borda_decorativa,roi,"[10, 250, 130, 470]",26400,0.028488,57.851,50.433,50.513,71.889,59.268,62.683
