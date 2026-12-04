@@ -1,0 +1,6 @@
+categoria,n_pixels,frac_dos_discrepantes,frac_a_ate_3px_da_borda_da_mascara
+estrela candidata,3689,0.224,0.002
+"dourado alongado (galão, dobra, borda/vazamento)",9359,0.569,0.117
+"escuro (dobra, sombra, mancha)",3224,0.196,0.236
+outro,184,0.011,0.223
+TOTAL (P95 local),16456,1.0,0.116

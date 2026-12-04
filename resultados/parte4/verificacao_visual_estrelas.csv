@@ -1,0 +1,51 @@
+id,cx,cy,area_px,alongamento,estrela_visivel,observacao
+8,588,56,47,1.43,False,"pequena mancha dourada, sem forma de estrela"
+12,591,96,138,1.29,True,estrela pintada no centro do recorte
+23,621,181,162,1.53,True,estrela pintada no centro do recorte
+31,662,267,186,1.15,True,estrela pintada no centro do recorte
+42,442,325,239,1.28,True,estrela pintada no centro do recorte
+45,699,339,296,1.08,True,estrela pintada no centro do recorte
+56,782,364,322,1.26,True,estrela pintada no centro do recorte
+60,398,371,223,1.25,True,estrela pintada no centro do recorte
+74,683,420,286,1.12,True,estrela pintada no centro do recorte
+77,350,424,216,1.38,True,estrela pintada no centro do recorte
+78,434,426,313,1.18,True,estrela pintada no centro do recorte
+83,752,435,335,1.35,True,estrela pintada no centro do recorte
+85,826,443,345,1.2,True,estrela pintada no centro do recorte
+92,390,474,301,1.19,True,estrela pintada no centro do recorte
+93,684,469,40,1.56,False,centro sem estrela (textura/dobra)
+100,684,499,370,1.23,True,estrela pintada no centro do recorte
+105,753,514,339,1.06,True,estrela pintada no centro do recorte
+106,833,517,298,1.16,True,estrela pintada no centro do recorte
+109,323,519,236,1.25,True,estrela pintada no centro do recorte
+121,772,565,87,1.35,False,mancha sem formato de estrela(textura/dobra)
+128,370,579,225,1.12,True,estrela pintada no centro do recorte
+130,290,587,224,1.27,True,estrela pintada no centro do recorte
+131,806,589,345,1.25,True,estrela pintada no centro do recorte
+132,723,584,21,1.79,False,deslocado: a estrela do recorte é a de id 135
+135,715,606,338,1.0,True,estrela pintada no centro do recorte
+145,864,638,293,1.26,True,estrela pintada no centro do recorte
+147,312,646,298,1.12,True,estrela pintada no centro do recorte
+148,768,646,416,1.04,True,estrela pintada no centro do recorte
+152,383,673,278,1.05,True,estrela pintada no centro do recorte
+156,732,689,360,1.09,True,estrela pintada no centro do recorte
+157,823,691,344,1.17,True,estrela pintada no centro do recorte
+166,283,721,124,1.58,True,estrela pintada no centro do recorte
+169,871,733,483,1.18,True,estrela pintada no centro do recorte
+170,340,735,373,1.12,True,estrela pintada no centro do recorte
+171,778,737,383,1.05,True,estrela pintada no centro do recorte
+180,819,782,406,1.11,True,estrela pintada no centro do recorte
+183,389,784,179,1.24,True,estrela pintada no centro do recorte
+186,295,790,299,1.13,True,estrela pintada no centro do recorte
+195,785,818,199,1.33,True,estrela pintada no centro do recorte
+198,857,831,297,1.08,True,estrela pintada no centro do recorte
+199,338,835,319,1.21,True,estrela pintada no centro do recorte
+210,302,902,333,1.24,True,estrela pintada no centro do recorte
+216,843,918,312,1.12,True,estrela pintada no centro do recorte
+238,302,992,236,1.09,True,estrela pintada no centro do recorte
+281,733,1245,21,1.63,False,ornamento do vestido na borda da máscara
+285,319,1257,64,1.56,True,estrela pintada no centro do recorte
+290,794,1309,179,1.23,True,estrela pintada no centro do recorte
+299,353,1481,191,1.11,True,estrela pintada no centro do recorte
+302,338,1547,190,1.15,True,estrela pintada no centro do recorte
+308,333,1637,55,1.76,True,estrela pintada no centro do recorte

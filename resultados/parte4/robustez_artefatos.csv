@@ -1,0 +1,5 @@
+perturbacao,IoU_P95_local,estrelas_detectadas,estrelas_originais_que_persistem
+Gaussiano 5×5 σ=1,0.702,47,0.94
+JPEG q=70,0.593,48,0.94
+"CLAHE (L, clip 2, 8×8)",0.461,49,0.98
+Máscara erodida 5 px,0.836,48,0.96

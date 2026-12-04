@@ -1,0 +1,70 @@
+{
+  "parte": 4,
+  "imagem": "img_011.jpeg",
+  "shape": [
+    1800,
+    1200,
+    3
+  ],
+  "mascara": "mascaras/mascara_manto.png",
+  "n_pixels_manto": 329117,
+  "espaco_cor": "CIELAB via cv2.cvtColor(float32 RGB em [0,1], COLOR_RGB2LAB) — sRGB/D65, L* 0-100",
+  "distancia": "Euclidiana (Delta E*76); em RGB para comparação",
+  "referencia_global": "média dos pixels da máscara do manto",
+  "sigma_local_px": 20,
+  "percentil_discrepancia": 95,
+  "percentis_sensibilidade": [
+    90,
+    95,
+    99
+  ],
+  "limiar_dourado_db": 8.0,
+  "limiar_escuro_dl": -8.0,
+  "fechamento_dourado_px": 3,
+  "area_min_componente_px": 15,
+  "estrela_area_px": [
+    20,
+    600
+  ],
+  "estrela_alongamento_max": 2.0,
+  "borda_mascara_px": 3,
+  "teste_jpeg_qualidade": 70,
+  "teste_erosao_px": 5,
+  "sigma_baixa_frequencia_px": 40,
+  "media_manto_rgb": [
+    119.082,
+    109.266,
+    92.054
+  ],
+  "media_manto_lab": [
+    46.407,
+    1.569,
+    11.129
+  ],
+  "limiar_p95_global": 32.251,
+  "limiar_p95_local": 25.828,
+  "iou_p95_global_vs_local": 0.4353,
+  "frac_var_dL_baixa_frequencia": 0.269,
+  "validacao_segmentacao": {
+    "IoU": 0.8587,
+    "Dice": 0.924,
+    "Precisao": 0.9959,
+    "Revocacao": 0.8618,
+    "IoU_sem_faixa_3px": 0.9023,
+    "pixels_SAM": 329117,
+    "pixels_referencia": 380341,
+    "TP": 327772,
+    "FP": 1345,
+    "FN": 52569
+  },
+  "n_estrelas_candidatas": 50,
+  "razao_blocagem_jpeg": 1.1702,
+  "limitacoes": [
+    "ΔE*76 em sRGB/D65 presumido; sem calibração de cor da fotografia",
+    "Média global confunde iluminação com cor; por isso há a referência local",
+    "Classificação por regras (área, alongamento, Δb*, ΔL*) — heurística, não aprendizado",
+    "Conferência das estrelas por inspeção visual, sem anotação independente",
+    "Referência do IoU desenhada por uma pessoa após ver a máscara do SAM",
+    "Componentes na borda dependem da máscara do SAM (vazamentos nos raios)"
+  ]
+}
